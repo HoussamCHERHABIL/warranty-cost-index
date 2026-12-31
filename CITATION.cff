@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use these figures, please cite them as below and link to https://qbe.ai/index."
+type: dataset
+title: "qbe Warranty Cost Index"
+abstract: "Monthly index of vehicle repair costs (parts and shop labor) in Canada and the United States, 2019 = 100, with the change since a 3, 4 or 5 year vehicle warranty contract was sold. Built from Statistics Canada and US Bureau of Labor Statistics consumer price series."
+authors:
+  - family-names: Cherhabil
+    given-names: Sam
+    name-suffix: "P.Eng."
+    affiliation: "qbe.ai"
+version: "issue 0 (data to 2026-10)"
+date-released: 2026-12-04
+license: CC-BY-4.0
+url: "https://qbe.ai/index"
+repository: "https://qbe.ai/data"
+repository-code: "https://github.com/HoussamCHERHABIL/warranty-cost-index"
+keywords:
+  - vehicle warranty
+  - vehicle service contract
+  - repair cost inflation
+  - claim severity
+  - consumer price index
+  - Canada
+  - United States
