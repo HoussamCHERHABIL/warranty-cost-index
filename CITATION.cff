@@ -8,8 +8,8 @@ authors:
     given-names: Sam
     name-suffix: "P.Eng."
     affiliation: "qbe.ai"
-version: "issue 0 (data to 2026-10)"
-date-released: 2026-12-04
+version: "issue 1 (data to 2026-11)"
+date-released: 2027-01-01
 license: CC-BY-4.0
 url: "https://qbe.ai/index"
 repository: "https://qbe.ai/data"

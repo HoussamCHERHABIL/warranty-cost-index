@@ -5,16 +5,17 @@ What it costs to repair a vehicle today, compared with a year ago and with the m
 - Page and method: https://qbe.ai/index
 - Open data catalogue: https://qbe.ai/data
 - Publisher: qbe.ai, Montréal. Author: Sam Cherhabil, P.Eng.
-- Issue 0: data from January 2016 to October 2026, built 2026-12-04.
+- Issue 1: data from January 2016 to November 2026, published 2027-01-01.
+- Earlier issue: issue 0, data to October 2026 (Canada 130.5, United States 144.5), built 2026-12-04. Every earlier month stays in the CSV.
 
 qbe.ai is predictive financial intelligence for vehicle warranty insurers. It is an independent company, not affiliated with QBE Insurance Group.
 
-## Latest values (issue 0, October 2026)
+## Latest values (issue 1, November 2026)
 
 | Country | Index (2019 = 100) | Year over year | Since a 3 year contract was sold | Since 4 years | Since 5 years | All-items CPI, 5 years |
 |---|---|---|---|---|---|---|
-| Canada | 130.5 | +2.7% | +9.3% | +15.4% | +23.5% | +18.4% |
-| United States | 144.5 | not computable (see limits); September 2026: +3.5% | +13.5% | +18.3% | +31.6% | +22.0% |
+| Canada | 130.5 | +2.7% | +9.3% | +15.4% | +23.5% | +17.4% |
+| United States | 144.2 | +3.9% | +13.1% | +17.0% | +30.6% | +20.9% |
 
 A contract priced on repair costs at the time of sale pays its claims at today's costs. The "since" columns are that gap.
 
@@ -22,7 +23,7 @@ A contract priced on repair costs at the time of sale pays its claims at today's
 
 | File | What |
 |---|---|
-| `data/qbe_warranty_cost_index.csv` | 260 rows: 2 countries x 130 months |
+| `data/qbe_warranty_cost_index.csv` | 262 rows: 2 countries x 131 months |
 | `data/qbe_warranty_cost_index.json` | the same rows, with source and licence fields |
 | `CITATION.cff` | how to cite |
 | `LICENSE` | Creative Commons Attribution 4.0 (CC BY 4.0) |
@@ -69,7 +70,7 @@ United States: US Bureau of Labor Statistics, CPI for All Urban Consumers, US ci
 
 - Consumer prices, not insurer claim costs. These are what households pay at shops and parts counters. They show the direction and size of repair inflation, not any insurer's own claim cost.
 - Canada moves quarterly. Statistics Canada changes these two components with January, April, July and October data; the months in between repeat the last value.
-- US October 2025 is missing. BLS did not publish October 2025 CPI, so the US year-over-year change for October 2026 cannot be computed.
+- US October 2025 is missing. BLS did not publish October 2025 CPI, so October 2026 has no year-over-year value. November 2026 has one: +3.9%.
 - The agencies can revise values. The index is rebuilt in full at each release.
 
 ## Licence
@@ -80,7 +81,7 @@ The underlying series belong to their publishers and keep their own terms: Stati
 
 ## Cite this
 
-Cherhabil, S. (2026). qbe Warranty Cost Index, issue 0 (data to October 2026). qbe.ai. https://qbe.ai/index
+Sam Cherhabil, P.Eng., qbe.ai, "qbe Warranty Cost Index", issue 1, November 2026 data, built from Statistics Canada table 18-10-0004-01 and US BLS CPI-U series CUUR0000SETD and CUUR0000SETC. https://qbe.ai/index
 
 ## Contact
 
